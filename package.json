@@ -1,0 +1,15 @@
+{
+  "name": "gadget-data-extraction",
+  "version": "0.0.1",
+  "dependencies": {
+    "tiny-graphql-query-compiler": "^0.2.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "vitest": "^3.2.3",
+    "msw": "^2.10.2"
+  },
+  "scripts": {
+    "test": "vitest"
+  }
+}
