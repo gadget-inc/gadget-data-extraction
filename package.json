@@ -6,7 +6,7 @@
   },
   "devDependencies": {
     "@types/express": "^5.0.0",
-    "vitest": "^3.2.3",
+    "vitest": "^3.2.6",
     "msw": "^2.10.2"
   },
   "scripts": {
